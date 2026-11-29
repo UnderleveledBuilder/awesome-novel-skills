@@ -10,7 +10,7 @@ Most projects come from the Chinese web-novel scene (Qidian, Fanqie Novel, Jinji
 
 {{count}} skills and tools + {{apps}} related open-source apps · metadata updated {{updated}}
 
-✍️ **Turn an idea into a vertical short-drama script**: [dramawriter](https://write.shortdramaskills.com) is a site made by this list's maintainer. You write one sentence; three screenwriting skills (zenstory, Shanyin and jtydhr88) each write a pitch, and you pick one blind, then see who wrote it. The pitches, the full skeleton, the characters and outline episodes 1–5 are free; after that you pay with credits. It has no effect on what gets listed or how it ranks.
+✍️ **Turn an idea into a vertical short-drama script**: [dramawriter](https://write.shortdramaskills.com/?from=gh-novel-en) is a site made by this list's maintainer. You write one sentence; three screenwriting skills (zenstory, Shanyin and jtydhr88) each write a pitch, and you pick one blind, then see who wrote it. The pitches, the full skeleton, the characters and outline episodes 1–5 are free; after that you pay with credits. It has no effect on what gets listed or how it ranks.
 
 ## Which skill to install for premises
 

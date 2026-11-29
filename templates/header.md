@@ -10,7 +10,7 @@
 
 收录 {{count}} 个 skill 和工具 + {{apps}} 个相关开源应用 · 元数据更新于 {{updated}}
 
-✍️ **想把一个点子写成竖屏短剧剧本**：[dramawriter](https://write.shortdramaskills.com) 是本清单维护者做的网站。你写一句话，zenstory、山音、jtydhr88 三个编剧 skill 各写一份方案，你盲选，选完才揭晓是谁写的。方案、全剧骨架、人物和分集大纲前 5 集免费，往后按积分付费。它不影响收录和排名。
+✍️ **想把一个点子写成竖屏短剧剧本**：[dramawriter](https://write.shortdramaskills.com/?from=gh-novel) 是本清单维护者做的网站。你写一句话，zenstory、山音、jtydhr88 三个编剧 skill 各写一份方案，你盲选，选完才揭晓是谁写的。方案、全剧骨架、人物和分集大纲前 5 集免费，往后按积分付费。它不影响收录和排名。
 
 ## 定选题装哪个
 
