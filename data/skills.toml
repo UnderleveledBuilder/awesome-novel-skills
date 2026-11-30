@@ -2772,7 +2772,7 @@ note_en = "Also derived from saudadez21/novel-downloader (the LICENSE keeps the 
 checked = 2026-11-16
 
 [[skills]]
-repo    = "addallno/fqdt"
+repo    = "addallno/FanqieCLI"
 desc    = "番茄小说下载命令行（Rust）：搜索、按章节范围下载导出 TXT/EPUB、增量更新、书架管理，还能下官方有声书"
 desc_en = "Fanqie Novel download CLI (Rust): search, download by chapter range to TXT/EPUB, incremental updates and bookshelf management, plus official audiobook downloads"
 group   = "sources"
