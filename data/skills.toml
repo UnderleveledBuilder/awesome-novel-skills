@@ -781,6 +781,17 @@ agents  = ["codex"]
 checked = 2026-10-14
 
 [[skills]]
+repo    = "foreverse-app/character-card-skills"
+desc    = "以 2–3 部小说为语感锚点的仿写 skill（style-anchor-fusion），另含中英角色卡创作与确定性 AI 味检测器"
+desc_en = "Style-anchor fiction writing skill (2-3 reference novels), EN/ZH character card authoring skills, and deterministic AI-flavor detectors (SillyTavern v2/v3 compatible)"
+group   = "tools"
+stages  = ["character", "drafting", "revision"]
+format  = "skill"
+lang    = "multi"
+agents  = ["claude-code", "codex", "cursor", "gemini-cli"]
+checked = 2026-12-17
+
+[[skills]]
 repo    = "xbraindance/Creative-writing-skill"
 desc    = "用 Verbalized Sampling 一次给出多版点子、开头、大纲和人物，草稿自动归档进项目 wiki，带卡文诊断和批评命令"
 desc_en = "Uses Verbalized Sampling to offer multiple versions of ideas, openings, outlines and characters at once, auto-files drafts into a project wiki, with writer's-block diagnosis and critique commands"
